@@ -7,3 +7,4 @@ server:
 
 external-service:
   base-url: ${EXTERNAL_SERVICE_URL:https://external-api.acnbootcamp.lv/api}
+  token: ${EXTERNAL_SERVICE_TOKEN:}

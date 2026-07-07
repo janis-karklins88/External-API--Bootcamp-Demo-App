@@ -90,17 +90,17 @@ Bonus:
 src/main/java/com/accenture/externalapis/demo/
 ├── client/
 │   ├── BookRestClient.java          (interface - blocking client seam)
-│   ├── BookRestClientImpl.java      (TODO - implement with RestClient)
+│   ├── BookRestClientImpl.java      (RestClient implementation)
 │   ├── BookWebClient.java           (interface - non-blocking client seam)
-│   ├── BookWebClientImpl.java       (TODO - implement with WebClient)
-│   └── ClientException.java         (TODO - design yourself)
+│   ├── BookWebClientImpl.java       (WebClient implementation)
+│   └── ClientException.java         (wraps external service errors)
 ├── config/
 │   ├── ExternalServiceProperties.java   (typed config for external-service.base-url)
 │   └── GlobalExceptionHandler.java      (maps ClientException to HTTP error responses)
 ├── controller/
 │   └── BookController.java          (REST endpoints, already implemented)
 ├── dto/
-│   ├── BookApiResponse.java         (TODO - define to match raw external JSON)
+│   ├── BookApiResponse.java         (raw external API response DTO)
 │   └── BookDto.java                 (domain DTO, already defined)
 └── ExternalApisBootcampDemoApplication.java
 ```
